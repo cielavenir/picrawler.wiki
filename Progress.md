@@ -1,6 +1,6 @@
 ## Progress
 
-If you need Officially Unsuppoted features, you need to extend module. [ExtendingModule](ExtendingModule.md)
+If you need Officially Unsuppoted features, you need to extend module. [ExtendingModule](ExtendingModule)
 
 ### Progress
 1 Dec 2013

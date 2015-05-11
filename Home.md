@@ -6,7 +6,7 @@ Downloader for several picture websites, including Danbooru/DeviantART/Fg/Flickr
 
 Also you can extend module to add some special features.
 
-As for supported features, please check [Progress](Progress.md)
+As for supported features, please check [Progress](Progress)
 
 ### License
   * If you create a software providing the similar feature to Picrawler - New BSD License
